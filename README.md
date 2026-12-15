@@ -1,16 +1,18 @@
-## Rafael Nunes Santana
+# Hi, I'm Rafael 👋
 
-<!--
-**RafRunner/RafRunner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Cloud Engineer at **SENAI Goiás**, based in Goiânia, Brazil. I build LLM agents that run in production and the platform underneath them.
 
-Here are some ideas to get you started:
+- 🤖 **Now:** conversational and data agents on **Claude / AWS Bedrock** (Strands Agents, AgentCore, LangGraph), RAG pipelines, and LLM evaluation (LLM-as-judge, Langfuse, Arize Phoenix)
+- ☁️ **Platform:** AWS, Terraform & CDK, Kubernetes, Docker, GitLab CI/CD, Prometheus & Grafana
+- 🦀 **For fun:** Rust, chess engines, compilers and anything close to the hardware
+- 🎓 B.Sc. in Computer Engineering (UFG) · MBA in Full Cycle Architecture · AWS Certified Solutions Architect – Associate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+
+**Languages:** TypeScript · Python · Rust · Java · Go
+**AI:** Claude · AWS Bedrock · LangGraph · Strands Agents · RAG · Qdrant · S3 Vectors · Langfuse
+**Cloud & DevOps:** AWS · Terraform · AWS CDK · Kubernetes · Docker · GitLab CI/CD · Prometheus · Grafana
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/rafael-nunes-santana/) · rafaelns.br@gmail.com
